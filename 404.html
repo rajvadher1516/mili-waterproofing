@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Redirecting... | Mili Waterproofing</title>
+  <script>
+    (function () {
+      var path = window.location.pathname;
+      if (path.length > 1 && path.endsWith('/')) {
+        var cleanPath = path.slice(0, -1) + window.location.search + window.location.hash;
+        window.location.replace(cleanPath);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting... If you are not redirected automatically, <a href="/">go to homepage</a>.</p>
+</body>
+</html>
