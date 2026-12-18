@@ -1522,7 +1522,7 @@
           <div class="author-avatar">D</div>
           <div class="author-info">
             <strong class="author-name">Dilip Khandla</strong>
-            <span>Society Chairman, Adajan, Surat</span>
+            <span>Bungalow Owner, Adajan, Surat</span>
           </div>
         </div>
       </div>
@@ -1780,6 +1780,19 @@
     <p>&copy; 2026 Mili Waterproofing — Surat, Gujarat. All Rights Reserved.</p>
     <p style="font-size: 0.8rem;">Professional Waterproofing • PU Injection Grouting • Scientific Leak Diagnostics</p>
   </footer>
-
+<script>
+  var navList = document.querySelector('.nav-links');
+  var menuBtn = document.querySelector('.menu-toggle');
+  menuBtn.setAttribute('aria-expanded', 'false');
+  menuBtn.addEventListener('click', function () {
+    menuBtn.setAttribute('aria-expanded', navList.classList.contains('open'));
+  });
+  navList.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      navList.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
 </body>
 </html>
